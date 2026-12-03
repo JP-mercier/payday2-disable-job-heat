@@ -1,9 +1,9 @@
 {
 	"name" : "Disable Job Heat",
 	"description" : "Stop the game from giving you bonuses/reductions for not playing a map for a long time/abusing it.",
-	"author" : "Javgarag",
+	"author" : "Javgarag (patch: jpmercier)",
 	"contact" : "Discord: Javgarag#0085",
-	"version" : "1.1.0",
+	"version" : "1.1.0-jp1",
 	"blt_version" : 2,
 	"priority" : -1, 
 	"color" : "54 63 163",
